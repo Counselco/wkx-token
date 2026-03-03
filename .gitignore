@@ -1,0 +1,21 @@
+# Compiled contracts
+out/
+cache/
+
+# Dependencies
+lib/
+
+# Environment files (may contain private keys!)
+.env
+.env.*
+
+# Private keys — NEVER commit these
+*.key
+*.pem
+
+# Foundry broadcast logs (contain transaction details)
+broadcast/
+
+# OS files
+.DS_Store
+Thumbs.db
